@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>This page works nights</title>
+<meta name="description" content="Two films and three ads for Hypervolt, by Aayush Sharma.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#16171C">
+<meta property="og:title" content="This page works nights">
+<meta property="og:description" content="Two films and three ads for Hypervolt, by Aayush Sharma.">
+<meta property="og:image" content="https://celestiq.github.io/the-sovereign-operator/hypervolt/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.webp">
+<link rel="preload" href="fonts/rubik-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="core.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-all-title="The whole night">
+<div class="wall" aria-hidden="true">
+  <picture><source media="(max-width:820px)" srcset="img/tall_evening.webp"><img src="img/wide_evening.webp" alt=""></picture>
+  <picture class="is-night"><source media="(max-width:820px)" srcset="img/tall_night.webp"><img src="img/wide_night.webp" alt=""></picture>
+  <picture class="is-morning"><source media="(max-width:820px)" srcset="img/tall_morning.webp"><img src="img/wide_morning.webp" alt=""></picture>
+  <canvas></canvas>
+</div>
+
+<header class="nav" data-furniture>
+  <a class="logo" href="#top" aria-label="For Hypervolt. Back to the evening."><img src="img/logo.webp" width="1168" height="136" alt="Hypervolt"></a>
+  <p class="clock"><b>18:00</b><span>about <em>25p</em> a unit</span></p>
+  <button class="btn quiet" data-all>See all five</button>
+</header>
+
+<main>
+<section class="open" id="top">
+  <div class="words">
+    <h1>This page <b>works nights.</b></h1>
+    <p class="who">Two films and three ads for Hypervolt, by <span data-name></span>.</p>
+    <p>It’s six in the evening, and a unit of electricity is about 25p. Scroll, and it gets late.</p>
+    <button class="btn lamp" aria-pressed="false">Turn out the light</button>
+  </div>
+</section>
+
+<section class="shift" data-piece="nightshift" id="nightshift" data-title="The night shift" data-kind="Film, 19 seconds" data-thumb="img/poster_nightshift.webp">
+  <figure class="film wide" data-src="video/nightshift.mp4" data-poster="img/poster_nightshift.webp" data-title="The night shift" data-len="19"></figure>
+  <div class="words">
+    <div><h2>The <b>night shift</b></h2><p class="kind">Film, 19 seconds. Home 3 Pro</p></div>
+    <div><p>The cheap electricity everybody talks about turns up while you’re asleep.</p>
+    <p>So here’s the one that stays up for it. One wall, one charger, rain to sunrise.</p></div>
+  </div>
+</section>
+
+<section class="tariffs split" data-piece="tariffs" id="tariffs" data-title="Off-peak" data-kind="Film, 29 seconds" data-thumb="img/poster_tariffs.webp">
+  <div class="words">
+    <h2>Off-peak, <b>like the trains</b></h2>
+    <p class="kind">Film, 29 seconds. For TikTok and Reels</p>
+    <p>“Smart tariff” sounds like homework. Off-peak doesn’t, because trains have had it for years.</p>
+    <p>The film is purple while electricity costs more and green once it’s cheap. At midnight, so is this page.</p>
+  </div>
+  <figure class="film" data-src="video/tariffs.mp4" data-poster="img/poster_tariffs.webp" data-title="Off-peak" data-len="29"></figure>
+</section>
+
+<section class="label split flip" data-piece="label" id="label" data-title="Reduced" data-kind="Ad, feed" data-thumb="img/ad_label.webp">
+  <div class="ads" data-title="Reduced" data-alt="A black Hypervolt car charger with a yellow supermarket label stuck on it: reduced, electricity, one unit, EV tariff, was 25p, now about 7p, best after midnight. Headline: Electricity gets reduced at night." data-sizes="Feed:img/ad_label.webp"></div>
+  <div class="words">
+    <h2><b>Reduced</b></h2>
+    <p class="kind">Ad, feed</p>
+    <p>In Britain, a yellow sticker makes people stop and look.</p>
+    <p>So cheap electricity gets one as well.</p>
+    <div class="slap" aria-hidden="true"><span>25p</span><img src="img/sticker.webp" alt="" width="800" height="573"></div>
+  </div>
+</section>
+
+<section class="party split" data-piece="neighbours" id="neighbours" data-title="The neighbours" data-kind="Ad, feed" data-thumb="img/ad_neighbours.webp" data-mode="party">
+  <i class="rays" aria-hidden="true"></i>
+  <div class="words">
+    <h2>The <b>neighbours</b></h2>
+    <p class="kind">Ad, feed</p>
+    <p>New owners want to know two things about the lights: what they can do, and how to turn them off.</p>
+    <p>This ad answers both.</p>
+    <div class="modes" role="group" aria-label="Charger lights"><button class="btn" data-set="party" aria-pressed="true">Party mode</button><button class="btn" data-set="stealth" aria-pressed="false">Stealth mode</button></div>
+  </div>
+  <div class="ads" data-title="The neighbours" data-alt="A street of terraced houses at night, with purple and blue light bursting from one car charger while neighbours and a cat look out of their windows. Headline: Yes, our car charger has a party mode." data-sizes="Feed:img/ad_neighbours.webp"></div>
+</section>
+
+<section class="staff split flip" data-piece="staff" id="staff" data-title="Employee of the month" data-kind="Ad, feed" data-thumb="img/ad_staff.webp">
+  <i class="sun" aria-hidden="true"></i>
+  <div class="ads" data-title="Employee of the month" data-alt="A framed portrait of a Hypervolt car charger on a staffroom wall, with a brass plate reading Employee of the Month, Night Shift." data-sizes="Feed:img/ad_staff.webp"></div>
+  <div class="words">
+    <h2>Employee <b>of the month</b></h2>
+    <p class="kind">Ad, feed</p>
+    <p>It starts when electricity gets cheap, and the car is ready by breakfast.</p>
+    <p>Anybody else who worked those hours would get a plaque.</p>
+  </div>
+</section>
+
+<section class="end" id="end">
+  <div class="words">
+    <h2>Morning. <b>The car’s charged.</b></h2>
+    <p>That was a whole night shift, and all you did was scroll.</p>
+    <div class="cta"><a class="btn go" data-hello href="#hello">Say hello</a><a class="btn quiet" href="#top">Go again tonight</a></div>
+    <a class="mail" data-mail href="#mail"></a>
+  </div>
+</section>
+</main>
+<script src="config.js"></script>
+<script src="core.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
