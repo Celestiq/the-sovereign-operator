@@ -1,0 +1,94 @@
+/* Carv. Measured on getcarv.com: light 300 headlines at 120, 64 and 32 px, set tight; 13 px bold capitals at 2 px; navy, snow, black pills, mint for the run. */
+@font-face{font-family:Urbanist;src:url(fonts/urbanist.woff2) format("woff2");font-weight:100 900;font-display:block}
+:root{--navy:#121F38;--snow:#E6EAF3;--quiet:#44586B;--mint:#00FFCC;--dusk:#C9D1E2;--pad:clamp(24px,5vw,80px);--side:26%}
+body{font:500 19px/1.5 Urbanist,sans-serif;color:var(--navy);background:var(--snow) repeating-linear-gradient(90deg,#121f3807 0 2px,#fff0 2px 9px)}
+#snow{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.up{position:relative;z-index:1}
+h1,h2{font-weight:300;text-wrap:balance}
+h1{font-size:clamp(54px,8.33vw,120px);line-height:.95;letter-spacing:-.022em}
+h2{font-size:clamp(44px,5vw,72px);line-height:1;letter-spacing:-.024em}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid #2BB0ED;outline-offset:4px;border-radius:6px}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:3px 28px 0;border-radius:100px;background:#000;color:#fff;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;text-decoration:none;transition:background-color .4s cubic-bezier(.4,0,.2,1),color .4s cubic-bezier(.4,0,.2,1)}
+.pill:hover{background:var(--navy)}
+.pill.line{background:none;color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--navy)}.pill.line:hover{background:var(--navy);color:#fff}
+.says{background:#fff;border-top:4px solid #2C6A57;padding:12px 18px 13px;font-weight:600;font-size:24px;line-height:1.15;width:max-content}
+
+.nav{position:absolute;inset:0 0 auto;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:20px var(--pad)}
+.nav p{display:flex;align-items:center;gap:12px;font-size:17px}.nav img{width:112px}
+
+.open{height:min(100svh,62vw);min-height:640px;position:relative}
+.plate{position:absolute;inset:0;z-index:1;-webkit-mask:linear-gradient(#000 82%,#0000);mask:linear-gradient(#000 82%,#0000)}
+.plate img{width:100%;height:100%;object-fit:cover;object-position:80% 40%}
+.open .up{padding:clamp(110px,15svh,180px) var(--pad) 0;max-width:calc(var(--pad) + 56vw);z-index:2}
+.lead{margin-top:28px;max-width:31em;font-size:21px;line-height:1.42}
+.mail{margin-top:14px}
+.gate{position:absolute;width:1px;height:1px;pointer-events:none}
+.gate.start{left:74%;bottom:6%}
+
+.room{padding:clamp(90px,15vh,170px) 0;position:static}
+.room .wrap{max-width:1440px;margin:auto;padding:0 var(--pad);display:grid;grid-template-columns:minmax(0,370px) minmax(0,400px) minmax(200px,1fr);gap:clamp(32px,5vw,76px);align-items:center}
+.room.b .wrap{grid-template-columns:minmax(200px,1fr) minmax(0,400px) minmax(0,400px)}
+.room.b .copy{order:2}.room.b .ads{order:3}.room.b .wrap::before{content:"";order:1}
+.copy p+p{margin-top:14px}.copy h2{margin-bottom:16px}.copy .kind{font-size:16px;color:var(--quiet);margin-bottom:22px}
+.film,.ads button{border-radius:14px;box-shadow:0 26px 60px -24px #121f3873}
+.film{width:100%;background:#BACAD7}
+.film .film-play{border-radius:100px;background:#000;color:#fff;padding:2px 30px 0;min-height:58px;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;white-space:nowrap;transition:background-color .4s}
+.film .film-play:hover{background:var(--navy)}
+.ads img{width:100%}
+/* each room's own ground has to be a plain background: the tracks are drawn between it and the work */
+.dark{background:#0B142A;color:#fff}.dark .copy .kind{color:#A9B9CC}.dark .ads button{box-shadow:0 0 0 1px #ffffff1f}
+.a .says{position:absolute;right:22%;top:10%;rotate:-2deg}
+
+.turn{position:relative;padding:0;min-height:56.25vw;display:flex;align-items:center}
+.held{position:absolute;inset:0;z-index:1;-webkit-mask:linear-gradient(#0000,#000 9%,#000 91%,#0000);mask:linear-gradient(#0000,#000 9%,#000 91%,#0000)}
+.held img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:0 50%;visibility:hidden}.held img.is-on{visibility:visible}
+.room.turn .wrap{width:100%;z-index:2;grid-template-columns:1fr min(300px,22vw) min(350px,24vw);gap:44px}
+.turn .copy{grid-column:2}.turn .film{grid-column:3}
+
+.end{background:linear-gradient(#DDE2EE,var(--dusk) 30%);overflow:clip}
+.end .wrap{max-width:1320px;margin:auto;padding:0 var(--pad);display:grid;grid-template-columns:minmax(0,600px) minmax(0,440px);justify-content:space-between;gap:48px;align-items:center}
+.view{position:relative;height:960px}
+.view canvas{position:absolute;inset:0;width:100%;height:100%}
+.legs{position:absolute;top:-6px;left:50%;width:390px;margin-left:-195px;transform-origin:50% -60%;animation:sway 5.5s ease-in-out infinite alternate}
+@keyframes sway{from{rotate:-.9deg}to{rotate:.9deg}}
+.view .says{position:absolute;left:0;top:452px;rotate:-1.5deg}
+.marks a{position:absolute;translate:0 -50%;font-size:16px;font-weight:600;white-space:nowrap;text-decoration:none;padding:8px 0}.marks a:hover{text-decoration:underline}.marks a.is-left{translate:-100% -50%}
+.end .copy{padding:80px 0}
+.end h2{font-size:clamp(72px,9vw,128px);letter-spacing:-.03em;margin-bottom:30px}
+.tip{display:flex;gap:14px;align-items:center;background:var(--navy);color:#fff;border-radius:8px;padding:16px 22px 16px 18px;width:fit-content;font-size:22px;line-height:1.2;font-weight:600;margin-bottom:18px}.tip svg{flex:none}
+.skipped:empty{display:none}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px!important}
+
+dialog{background:#fff;color:var(--navy);border-radius:16px;padding:20px}dialog::backdrop{background:#121f38d9}
+.dlg-x{font-size:30px;font-weight:300;margin-left:auto}.dlg-sizes{display:none}
+#pf-all{width:min(1000px,94vw);padding:28px}#pf-all h2{margin-bottom:24px}#pf-all img{border-radius:10px;margin-bottom:10px}#pf-all a{font-weight:600}#pf-all small{font-weight:500;color:var(--quiet);font-size:15px}#pf-all ul{grid-template-columns:repeat(auto-fill,minmax(126px,1fr))}
+.nojs{padding:24px}
+
+@media(max-width:1180px) and (min-width:1001px){
+  .room .wrap{grid-template-columns:minmax(0,330px) minmax(0,1fr) 150px;gap:36px}.room.b .wrap{grid-template-columns:150px minmax(0,1fr) minmax(0,340px)}
+  .room.turn .wrap{grid-template-columns:1fr 23vw 24vw;gap:32px}.turn .copy{font-size:17px}.a .says{right:var(--pad);font-size:20px}
+}
+/* On a phone the work takes three quarters of the width and the tracks get the rest, changing sides at every piece. */
+@media(max-width:1000px){
+  body{font-size:18px}
+  .nav{padding:14px 20px}.nav img{width:92px}.nav .pill{min-height:46px;padding:2px 20px 0}
+  .open{height:auto;min-height:0;padding-bottom:86vw;background:linear-gradient(#D3DBEC,#EBEAEA 46%,#fff0 46%)}
+  .open .up{padding:92px 20px 0;max-width:600px}.lead{font-size:18px;margin-top:16px}.mail{margin-top:8px}
+  .plate{inset:auto 0 0;height:122vw;-webkit-mask:linear-gradient(#0000,#000 26%,#000 90%,#0000);mask:linear-gradient(#0000,#000 26%,#000 90%,#0000)}.plate img{object-position:50% 100%}
+  .gate.start{left:57%;bottom:0}
+  .room{padding:64px 0}
+  .room .wrap,.room.b .wrap{display:flex;flex-direction:column;align-items:stretch;gap:26px;padding:0;width:min(74%,460px);margin:0 auto 0 20px;position:relative}
+  .room.b:not(.flip) .wrap,.room.a.flip .wrap,.room.turn .wrap{margin:0 20px 0 auto}.room.turn .wrap{width:min(74%,460px);gap:26px}.room.b .wrap::before{display:none}
+  .room .copy,.room.b .copy{order:0}.room .film,.room .ads,.room.b .ads{order:1;width:100%}
+  .copy h2{margin-bottom:10px}.copy .kind{margin-bottom:14px}
+  .a .says{right:auto;left:calc(100% - 58px);top:auto;bottom:-62px;font-size:18px;padding:8px 12px 9px;z-index:2}
+  .turn{display:block;min-height:0;padding:0 0 64px}
+  .held{position:relative;inset:auto;height:min(104vw,640px)}.held img{object-position:3% 50%}
+  
+  .end .wrap{display:block;padding:0 20px}
+  .view{height:820px;max-width:480px;margin:auto}.legs{width:300px;margin-left:-150px}.view .says{top:350px;font-size:20px}
+  .end .copy{padding:24px 0 72px}.end h2{margin-bottom:22px}.tip{font-size:20px}
+  .marks a{font-size:15px}
+}
+@media(max-width:1000px){.ads{grid-auto-flow:row}}
